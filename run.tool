@@ -149,6 +149,7 @@ function check_and_get_deps
 		mv SSHRD_Script-* SSHRD_Script
 		curl -Lf 'https://github.com/verygenericname/sshtars/archive/9f9551a14a268148d920370635e9c1bce33bf49c.zip' | tar xf -
 		mv sshtars-*/* SSHRD_Script/sshtars
+		curl -Lf 'https://nightly.link/verygenericname/gaster/workflows/makefile/main/gaster-Darwin.zip' | tar xf - -C SSHRD_Script/Darwin
 		
 		curl -LfO 'https://github.com/asdfugil/ipad6-ipados18/releases/download/2025.11.17/Pongo.bin'
 		curl -LfO 'https://github.com/asdfugil/ipad6-ipados18/releases/download/2025.11.17/ramdisk.dmg'

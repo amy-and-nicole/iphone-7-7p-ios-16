@@ -41,7 +41,7 @@ This project combines files from a number of sources:
 
 - **iOS 16.6.1 for iPad 7**: base kernelcache, selected dyld cache binaries (`AGXMetalA10` plus compatibility shim, `H9ISP.mediacapture`, `H9ISPServices`, `HDR.videoprocessor`), AVE firmware
 - **iOS 16.6.1 for iPhone 8, 8 Plus** (used for 7 and 7 Plus respectively): base filesystem, cryptexes, additional display kexts (`AppleChestnutDisplayPMU`, `ApplePinotLCD`), speaker kexts (`AppleCS35L26Amp`, `AppleAD81006`), proximity sensor kext (`AppleProxDriver`)
-- **iOS 15.8.8 for iPhone 7, 7 Plus**: power management kexts (`AppleD2333PMU`, `AppleSN2400Charger`), audio/haptics kexts (`AppleVirtualMCA`, `AppleMaggieARCAudio`, `AppleCS42L71Audio`), home button kext (`AppleHIDTransportUART`), iBoot (patched), device tree (patched), multitouch firmware, wifi firmware, camera property lists (patched), audio plug-in, audio tunings, thermal monitor configs (patched)
+- **iOS 15.8.8 for iPhone 7, 7 Plus**: power management kexts (`AppleD2333PMU`, `AppleSN2400Charger`), audio/haptics kexts (`AppleVirtualMCA`, `AppleCS42L71Audio`, `AppleMaggieARCAudio`, `AppleHIDTransportUART`), iBoot (patched), device tree (patched), multitouch firmware, wifi firmware, camera property lists (patched), audio plug-in, audio tunings, thermal monitor configs (patched)
 - **iOS 16.6.1 for iPad Pro 2**: baseband kexts (`IOBorealisOwl`, `AppleBasebandN71`, `AppleBasebandPCIMAVControl`, `AppleBasebandPCIMAVPDP`), SEP firmware (patched)
 
 Custom tooling was developed to transfer kernel drivers between kernelcaches, extract libraries from the dyld cache, and unpack/patch/repack SEP firmware. (Currently, the output artifacts are shipped rather than the tools.)

@@ -52,6 +52,7 @@ While AI was used to write the tooling, this is **not** a decompilation or reimp
 
 - [asdfugil (Nick Chan)](https://github.com/asdfugil): original iPad 6 iPadOS 18 install guide and tooling (`openra1n`, `iBootpatch2`, etc.)
 - [verygenericname (Nathan)](https://github.com/verygenericname): [`SSHRD_Script`](https://github.com/verygenericname/SSHRD_Script)
+- [khanhduytran0 (Duy Tran)](https://github.com/khanhduytran0): [devicetree_parse](https://github.com/khanhduytran0/devicetree-parse)
 - [palera1n Team](https://palera.in), [checkra1n Team](https://checkra.in): palera1n, pongoOS, pongoterm, KPF, etc.
 - [turdus merula Team](https://sep.lol): `sep_racer`
 - [crystall1nedev (Aeva Isabella Luna)](https://github.com/crystall1nedev): [SSV fork of iBootpatch2](https://github.com/crystall1nedev/ipad6-ipados18/tree/ssv-patch), SEP tips

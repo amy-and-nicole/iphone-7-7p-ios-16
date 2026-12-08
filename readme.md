@@ -56,3 +56,4 @@ While AI was used to write the tooling, this is **not** a decompilation or reimp
 - [palera1n Team](https://palera.in), [checkra1n Team](https://checkra.in): palera1n, pongoOS, pongoterm, KPF, etc.
 - [turdus merula Team](https://sep.lol): `sep_racer`
 - [crystall1nedev (Aeva Isabella Luna)](https://github.com/crystall1nedev): [SSV fork of iBootpatch2](https://github.com/crystall1nedev/ipad6-ipados18/tree/ssv-patch), SEP tips
+- [xerub](https://github.com/xerub): [LZVN](https://github.com/xerub/LZVN)

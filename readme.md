@@ -2,6 +2,8 @@
 
 A port of iOS 16 to both sizes of the iPhone 7, which Apple only supported up to iOS 15, despite supporting the iPad 6 and 7 with the identical A10 SOC until iOS 17 and 18, respectively.
 
+![iPhone 7 Plus with iOS 16 home screen](.photos/PXL_20261209_005121181.jpg) ![iPhone 7 plus with iOS 16 "about" page](.photos/PXL_20261209_005138843.jpg)
+
 ## Supported devices
 
 | Model | Board | Name |
